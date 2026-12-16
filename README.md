@@ -1,5 +1,7 @@
 # Auth Passkey Service
 
+[English](README.md) · [Українська](README.uk.md)
+
 [![CI](https://github.com/txltedxgod/auth-passkey-service/actions/workflows/ci.yml/badge.svg)](https://github.com/txltedxgod/auth-passkey-service/actions)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
 [![Python 3.12](https://img.shields.io/badge/python-3.12-3776AB.svg?logo=python&logoColor=white)](https://www.python.org/)
